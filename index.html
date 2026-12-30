@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShiftPace — Calm Circadian &amp; Roster Companion for Shift Workers</title>
+  <style>
+    :root {
+      --bg: #F7F5F0;
+      --surface: #FFFFFF;
+      --border: #E5E0D5;
+      --ink: #222624;
+      --muted: #616863;
+      --sage: #5B7A67;
+      --sage-soft: rgba(91, 122, 103, 0.12);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 48px 20px 72px; }
+    header { text-align: center; margin-bottom: 36px; }
+    .badge {
+      display: inline-block;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--sage-soft);
+      color: var(--sage);
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-family: Georgia, "New York", serif;
+      font-size: 38px;
+      line-height: 1.15;
+      margin: 0 0 12px;
+      font-weight: 600;
+    }
+    .lead { color: var(--muted); font-size: 17px; max-width: 560px; margin: 0 auto; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 26px;
+      margin-bottom: 20px;
+    }
+    h2 {
+      font-family: Georgia, "New York", serif;
+      font-size: 22px;
+      margin: 0 0 12px;
+    }
+    ul { padding-left: 20px; margin: 0; }
+    li { margin-bottom: 8px; color: var(--muted); }
+    li strong { color: var(--ink); }
+    .links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 24px;
+    }
+    .btn {
+      display: inline-block;
+      text-decoration: none;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .btn-primary { background: var(--sage); color: #fff; }
+    .btn-secondary { background: var(--surface); color: var(--ink); border: 1px solid var(--border); }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="badge">100% On-Device · Zero Accounts · 20 Languages</div>
+      <h1>ShiftPace</h1>
+      <p class="lead">
+        A calm circadian sleep, shift-synced alarm, and schedule-overlap companion crafted for nurses, doctors, pilots, cabin crew, firefighters, and rotating shift workers.
+      </p>
+      <div class="links">
+        <a class="btn btn-primary" href="./support.html">Support &amp; FAQ</a>
+        <a class="btn btn-secondary" href="./privacy.html">Privacy Policy</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>Designed for Real Shift Lives</h2>
+      <ul>
+        <li><strong>24-Hour Shift Cycle Timeline:</strong> Automatic sleep blocks, Night-to-Off anchor recovery sleep, caffeine cutoffs, meal windows, and post-night sunlight cues.</li>
+        <li><strong>Shift-Synced Alarms:</strong> Native iOS 26 AlarmKit support (plus iOS 18–25 time-sensitive fallback) with Home Base time zone locking for pilots and flight crew.</li>
+        <li><strong>ShiftPace Together:</strong> Compare awake free days with partners and shift friends via private PNG/JPEG Schedule Cards with embedded QR codes — no servers or accounts.</li>
+        <li><strong>Watch-Optional Recovery:</strong> Blend Apple Health sleep, RHR, and HRV or use a 2-second Morning Check-In with optional duplicate-free Apple Health sleep sync.</li>
+        <li><strong>Fair Lifetime Pricing:</strong> 7-day free trial ($0, never auto-renews) followed by a single one-time Lifetime Unlock.</li>
+      </ul>
+    </section>
+
+    <footer>
+      ShiftPace provides general wellness and sleep-timing guidance only and is not a medical device.<br />
+      &copy; 2026 ShiftPace. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>

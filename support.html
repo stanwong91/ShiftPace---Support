@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support &amp; FAQ — ShiftPace</title>
+  <style>
+    :root {
+      --bg: #F7F5F0;
+      --surface: #FFFFFF;
+      --border: #E5E0D5;
+      --ink: #222624;
+      --muted: #5B625D;
+      --sage: #5B7A67;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; font-size: 14px; }
+    nav a { color: var(--sage); text-decoration: none; font-weight: 600; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 26px;
+      margin-bottom: 18px;
+    }
+    h1 { font-family: Georgia, "New York", serif; font-size: 32px; margin: 0 0 8px; }
+    h2 { font-family: Georgia, "New York", serif; font-size: 20px; margin: 0 0 10px; }
+    h3 { font-size: 16px; margin: 18px 0 6px; color: var(--ink); }
+    p { color: var(--muted); margin: 0 0 10px; }
+    .btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 11px 20px;
+      background: var(--sage);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 12px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="./index.html">&larr; ShiftPace</a>
+      <a href="./privacy.html">Privacy Policy</a>
+    </nav>
+
+    <section class="card">
+      <h1>ShiftPace Support</h1>
+      <p>Need help with your roster, alarms, Apple Health, or purchases? Check the quick answers below or open a support ticket anytime — no account or email required to browse FAQ.</p>
+      <a class="btn" href="https://github.com/stanwong91/shiftpace-support/issues/new" target="_blank" rel="noopener">Submit a Support Request</a>
+    </section>
+
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>1. Why don't ShiftPace alarms appear in Apple's built-in Clock app?</h3>
+      <p>On iOS 26+, ShiftPace schedules system-level alarms directly through Apple's native <strong>AlarmKit</strong> framework. They ring full-screen and break through Silent Mode, and are managed inside ShiftPace (check <strong>Today → Shift Alarms</strong> and <strong>Settings → Alarms &amp; Gentle Reminders</strong> to verify permission is granted and Shift Alarms is turned on).</p>
+
+      <h3>2. I'm a pilot or flight attendant crossing time zones — will my roster shift?</h3>
+      <p>No! Go to <strong>Settings → Rhythm Preferences → Time Zone Mode</strong> and choose <strong>Home Base</strong> to lock your roster dates, 24-hour sleep timeline, and alarms to your base airport time zone (including UTC). For regular travelers, <strong>Follow Device</strong> automatically adjusts upcoming alarms to local wall-clock time when you land.</p>
+
+      <h3>3. I don't wear an Apple Watch to sleep — will exercise recommendations still work?</h3>
+      <p>Yes! Use the 2-second <strong>Morning Check-In</strong> on the Today tab (or tap any of the last 7 days in <strong>Recovery</strong>) to log your sleep hours and how your body feels. You can also turn on <strong>Write Manual Sleep to Apple Health</strong> in Settings. If your watch only logs under 2.5 hours because it was charging overnight, ShiftPace automatically excludes it so you never get fake sleep debt.</p>
+
+      <h3>4. How do I sync schedules with my partner or shift friends?</h3>
+      <p>Go to <strong>Share → Together</strong>, generate your personal <strong>PNG or JPEG Schedule Card</strong> (with an embedded offline QR code), and send it over WhatsApp, iMessage, or AirDrop. Your partner saves the image and imports it in ShiftPace to instantly see every shared awake free window.</p>
+
+      <h3>5. Does the 7-day free trial auto-renew? How do I restore my Lifetime purchase?</h3>
+      <p>Never. The 7-day free trial is a $0 non-consumable pass that expires cleanly with zero automatic charges. If you reinstall ShiftPace or switch iPhones, open <strong>Settings → ShiftPace License → Restore Purchases</strong> while signed into the same Apple Account.</p>
+    </section>
+  </div>
+</body>
+</html>

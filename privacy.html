@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ShiftPace</title>
+  <style>
+    :root {
+      --bg: #F7F5F0;
+      --surface: #FFFFFF;
+      --border: #E5E0D5;
+      --ink: #222624;
+      --muted: #5B625D;
+      --sage: #5B7A67;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 36px 20px 64px; }
+    nav { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; font-size: 14px; }
+    nav a { color: var(--sage); text-decoration: none; font-weight: 600; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+    h1 { font-family: Georgia, "New York", serif; font-size: 32px; margin: 0 0 8px; }
+    h2 { font-family: Georgia, "New York", serif; font-size: 20px; margin: 24px 0 8px; }
+    p, li { color: var(--muted); }
+    strong { color: var(--ink); }
+    .meta { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+    .pill {
+      display: inline-block;
+      background: rgba(91, 122, 103, 0.12);
+      color: var(--sage);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    hr { border: 0; border-top: 1px solid var(--border); margin: 28px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="./index.html">&larr; ShiftPace</a>
+      <a href="./support.html">Support &amp; FAQ</a>
+    </nav>
+
+    <article class="card">
+      <div class="pill">Zero Servers · Zero Tracking · 100% On-Device</div>
+      <h1>Privacy Policy</h1>
+      <div class="meta">Effective Date: December 30, 2026 · App: ShiftPace (iOS)</div>
+
+      <p>
+        ShiftPace is built from the ground up as a <strong>100% local-first, offline-capable app</strong>. We do not operate user accounts, cloud databases, analytics trackers, advertising SDKs, or third-party data brokers. Your shift schedule, sleep preferences, and health metrics never leave your iPhone unless you explicitly choose to export or share them.
+      </p>
+
+      <h2>1. Data We Collect</h2>
+      <p><strong>None.</strong> ShiftPace does not collect, transmit, store, or sell any personal data, health data, location data, or usage telemetry to our servers or any third party.</p>
+
+      <h2>2. On-Device Data Storage</h2>
+      <p>Your shift roster, custom shift templates, preferences, daily sleep/feeling check-ins, and imported companion schedules are stored locally on your device using Apple's SwiftData framework (shared securely with the ShiftPace Home/Lock Screen widget via Apple's on-device App Group container).</p>
+
+      <h2>3. Apple Health (HealthKit)</h2>
+      <ul>
+        <li><strong>Read Access (Optional):</strong> If you grant permission, ShiftPace reads your sleep analysis, resting heart rate, and optional heart rate variability (HRV) strictly on-device to adjust daily recovery and training intensity suggestions.</li>
+        <li><strong>Write Access (Optional, Off by Default):</strong> If you enable <em>"Write Manual Sleep to Apple Health"</em> in Settings and grant permission, ShiftPace writes only the manual sleep entries you log into your device's Apple Health store.</li>
+        <li><strong>Zero Health Sharing:</strong> HealthKit data is never transmitted off your device, never shared with third parties, never used for advertising or marketing, and never included in exported schedule cards or calendar files.</li>
+      </ul>
+
+      <h2>4. Apple Calendar &amp; Schedule Sharing</h2>
+      <ul>
+        <li><strong>Apple Calendar (EventKit):</strong> Only accessed if you explicitly tap <em>Sync to Apple Calendar</em> and grant permission. ShiftPace writes only your chosen shift and optional Sleep Do-Not-Disturb blocks to the calendar you select.</li>
+        <li><strong>PNG/JPEG Schedule Cards &amp; .ics Exports:</strong> Generated 100% locally on your iPhone. Exported Schedule Cards include only your chosen display name, shift codes, and recovery sleep blocks — never personal shift notes or Apple Health metrics.</li>
+      </ul>
+
+      <h2>5. Alarms &amp; Notifications</h2>
+      <p>Shift-synced alarms (iOS 26 AlarmKit / iOS 18–25 local notifications) and gentle circadian reminders are scheduled entirely on-device by iOS. No push notification servers are used.</p>
+
+      <h2>6. Purchases &amp; Billing</h2>
+      <p>The 7-day free trial and one-time Lifetime Unlock are processed securely by Apple through StoreKit 2 and the App Store. ShiftPace never sees or stores your payment details.</p>
+
+      <h2>7. Non-Medical Wellness Notice</h2>
+      <p>ShiftPace provides general wellness, sleep-timing, and training-pacing guidance for rotating shift workers. It is not a medical device and does not diagnose, treat, cure, or prevent any disease or medical condition.</p>
+
+      <h2>8. Contact Us</h2>
+      <p>If you have any questions about this Privacy Policy, please reach us via our <a href="https://github.com/stanwong91/shiftpace-support/issues">ShiftPace Support Portal</a>.</p>
+
+      <hr />
+
+      <h1>隱私權政策（繁體中文摘要）</h1>
+      <p>
+        ShiftPace 採用 <strong>100% 本機離線優先設計</strong>：不設帳號登入、沒有雲端伺服器、不包含任何廣告或追蹤 SDK。你的班表、睡眠設定、每日快填與 Apple Health 恢復資料均僅儲存在你的 iPhone 本機，絕不會上傳至任何外部伺服器。
+      </p>
+      <ul>
+        <li><strong>Apple Health（可選）：</strong>僅於本機讀取睡眠、靜息心率及選用 HRV 以調整恢復建議；僅當你於設定主動開啟「將手動睡眠寫入 Apple Health」時，才會將手動紀錄寫入本機 Apple Health，絕不用於廣告或分享予第三方。</li>
+        <li><strong>日曆與圖片分享：</strong>完全於本機生成，分享給親友的 PNG/JPEG 班表圖卡僅含班次與睡眠時段，絕不包含個人備註或任何 Apple Health 數據。</li>
+        <li><strong>聯絡我們：</strong>如有任何疑問，請前往 <a href="https://github.com/stanwong91/shiftpace-support/issues">ShiftPace 支援專區（GitHub Issues）</a> 提交留言。</li>
+      </ul>
+    </article>
+  </div>
+</body>
+</html>
