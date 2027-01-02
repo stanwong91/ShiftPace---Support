@@ -671,16 +671,10 @@
     (e.g., "https://apps.apple.com/app/idXXXXXXXXXX") and commit!
   -->
   <script>
-    const APP_STORE_URL = ""; // Paste live App Store link here once approved!
+    const APP_STORE_URL = "https://apps.apple.com/app/shiftpace-shift-sleep-plan/id6853964436";
     if (APP_STORE_URL) {
       document.querySelectorAll("[data-appstore-link]").forEach((el) => {
         el.href = APP_STORE_URL;
-      });
-    } else {
-      document.querySelectorAll("[data-appstore-link]").forEach((el) => {
-        el.href = "https://tally.so/r/Z9lzGv";
-        const label = el.querySelector("[data-appstore-label]");
-        if (label) label.textContent = "Launching Soon on iOS · Get Notified";
       });
     }
   </script>
